@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1 class="logo">
+                <a href="index.html">
+                    <img src="imgs/logo.png" alt="Logo Letícia Figueiredo" width="50" height="50">
+                </a>
+            </h1>
+            <nav class="menu">
+                <ul>
+                    <li><a href="index.html"><b>home</b></a></li>
+                    <li><a href="sobre.html">sobre mim</a></li>
+                    <li><a href="contato.html">contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2>Entre em Contato</h2>
+            <p>Vamos conversar? Preencha o formulário abaixo e me envie sua mensagem.<br></p>
+            <p class="main-contat"><b>Será um prazer conversar com você!</b></p>
+        </section>
+
+        <form action="contato.html" method="get" class="form">
+            <label for="nome"></label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+            <label for="email"></label>
+            <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <section class="redes">
+            <h3 class="main-contat">Onde Me Encontrar:</h3>
+            <div class="icones-redes">
+                <a href="mailto:leticiahfs17@gmail.com" target="_blank">
+                    <img src="imgs/gmail.png" alt="Gmail">
+                </a>
+
+                <a href="https://www.linkedin.com/in/leticiaa-hfs/" target="_blank">
+                    <img src="imgs/linkedin.png" alt="LinkedIn">
+                </a>
+
+                <a href="https://github.com/leticiahfs" target="_blank">
+                    <img src="imgs/github.png" alt="GitHub">
+                </a>
+            </div>
+        </section>
+    </main>
+
+
+    <footer>
+        <p>Desenvolvido por Letícia Figueiredo</p>
+        <p><b>Todos os direitos reservados &copy; 2025</b></p><br>
+        <p class="validator">
+            <a href="https://jigsaw.w3.org/css-validator/check/referer">
+                <img style="border:0;width:88px;height:31px" src="https://jigsaw.w3.org/css-validator/images/vcss-blue"
+                    alt="CSS válido!">
+            </a>
+        </p>
+    </footer>
+
+</body>
+ 
+</html>
