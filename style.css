@@ -54,10 +54,7 @@ header {
     background: url('imgs/fundo-logo.png') no-repeat center center;
     background-size: cover;
     min-height: 60vh;
-}
-
-img {
-    max-width: 100%;
+    width: 100%;
 }
 
 /*main estilizado*/
@@ -114,8 +111,8 @@ main p {
 .photos img{
     border: 3px solid #b5aa9961;
     border-radius: 10px;
-    max-width: 100%;
-    transition: transform 0.3s;
+    max-width:1200px;
+    transition: 0.3s;
 }
 
 .photos img:hover{
@@ -177,7 +174,7 @@ main p {
 .icones-redes img {
     width: 40px;
     height: 40px;
-    transition: transform 0.3s;
+    transition: 0.3s;
 }
 
 .icones-redes img:hover {
