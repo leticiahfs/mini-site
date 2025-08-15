@@ -10,8 +10,6 @@ body {
     color: #222;
 }
 
-
-
 /* menu e logo*/
 header {
     background-color: #ebe3c8;
@@ -30,7 +28,6 @@ header {
 
 .logo img {
     height: 45px;
-    ;
 }
 
 .menu ul {
@@ -180,7 +177,6 @@ main p {
 .icones-redes img:hover {
     transform: scale(1.1);
 }
-
 
 /*footer*/
 footer {
